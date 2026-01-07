@@ -1,37 +1,33 @@
 import type { Route } from "./+types/_index";
-
-const TITLE_TEXT = `
- ██████╗ ███████╗████████╗████████╗███████╗██████╗
- ██╔══██╗██╔════╝╚══██╔══╝╚══██╔══╝██╔════╝██╔══██╗
- ██████╔╝█████╗     ██║      ██║   █████╗  ██████╔╝
- ██╔══██╗██╔══╝     ██║      ██║   ██╔══╝  ██╔══██╗
- ██████╔╝███████╗   ██║      ██║   ███████╗██║  ██║
- ╚═════╝ ╚══════╝   ╚═╝      ╚═╝   ╚══════╝╚═╝  ╚═╝
-
- ████████╗    ███████╗████████╗ █████╗  ██████╗██╗  ██╗
- ╚══██╔══╝    ██╔════╝╚══██╔══╝██╔══██╗██╔════╝██║ ██╔╝
-    ██║       ███████╗   ██║   ███████║██║     █████╔╝
-    ██║       ╚════██║   ██║   ██╔══██║██║     ██╔═██╗
-    ██║       ███████║   ██║   ██║  ██║╚██████╗██║  ██╗
-    ╚═╝       ╚══════╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝
- `;
+import Hero from "../components/sections/Hero";
+import About from "../components/sections/About";
+import Counter from "../components/sections/Counter";
+import Projects from "../components/sections/Projects";
+import Testimonials from "../components/sections/Testimonials";
+import Blog from "../components/sections/Blog";
+import Footer from "../components/sections/Footer";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "realstate-web" },
-    { name: "description", content: "realstate-web is a web application" },
+    { title: "AtlasGroup - Your Trusted Partner in Real Estate Excellence" },
+    {
+      name: "description",
+      content:
+        "AtlasGroup Real Estate manages real estate around the globe and prioritizes making a positive impact in the communities where we operate.",
+    },
   ];
 }
 
 export default function Home() {
   return (
-    <div className="container mx-auto max-w-3xl px-4 py-2">
-      <pre className="overflow-x-auto font-mono text-sm">{TITLE_TEXT}</pre>
-      <div className="grid gap-6">
-        <section className="rounded-lg border p-4">
-          <h2 className="mb-2 font-medium">API Status</h2>
-        </section>
-      </div>
-    </div>
+    <main className="min-h-screen">
+      <Hero />
+      <About />
+      <Counter />
+      <Projects />
+      <Testimonials />
+      <Blog />
+      <Footer />
+    </main>
   );
 }
