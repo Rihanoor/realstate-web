@@ -75,7 +75,7 @@
 }
 
 @theme inline {
-  --font-sans: "Inter", sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
   --font-display: "Playfair Display", serif;
   --color-ring: var(--ring);
   --color-input: var(--input);

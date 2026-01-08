@@ -10,25 +10,25 @@ export default function Hero() {
 
   const slides = [
     {
-      image: "https://picsum.photos/1920/1080?random=1",
-      title: "Your Trusted Partner in Real Estate Excellence",
-      subtitle: "Transforming Communities with Passion, Expertise, and Trusted Partnerships",
+      image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1920&auto=format&fit=crop",
+      title: "Architecting Legacies in Modern Living",
+      subtitle: "Signature Developments Crafted with Uncompromising Precision",
       description:
-        "AtlasGroup Real Estate manages real estate around the globe and prioritizes making a positive impact in the communities where we operate.",
+        "We curate extraordinary spaces that blend timeless aesthetics with forward-thinking urban design, creating more than just homes—we create landmarks.",
     },
     {
-      image: "https://picsum.photos/1920/1080?random=2",
-      title: "Building Trust for Over a Decade",
-      subtitle: "We're Proud to Partner with Best-in-Class Clients",
+      image: "https://images.unsplash.com/photo-1600607687940-4e2a09695d51?q=80&w=1920&auto=format&fit=crop",
+      title: "Where Sophistication Meets the Horizon",
+      subtitle: "Redefining Luxury Real Estate Through Global Expertise",
       description:
-        "We developed landmark real estate projects that deliver lasting value to investors and communities.",
+        "Experience a portfolio of exclusive properties designed for those who seek the exceptional. From metropolitan towers to coastal enclaves.",
     },
     {
-      image: "https://picsum.photos/1920/1080?random=3",
-      title: "Creating Lasting Value Through Excellence",
-      subtitle: "Your Gateway to Premium Real Estate Investments",
+      image: "https://images.unsplash.com/photo-1600566753190-17f0bb2a6c3e?q=80&w=1920&auto=format&fit=crop",
+      title: "Sustainable Enclaves for Generations",
+      subtitle: "Visionary Spaces Built for a Conscious Tomorrow",
       description:
-        "We are dedicated to implementing sustainable solutions that reduce environmental impact while collaborating with our partners.",
+        "We are pioneering the next era of development by integrating regenerative technologies with world-class architecture to foster thriving communities.",
     },
   ];
 
@@ -53,9 +53,8 @@ export default function Hero() {
         {slides.map((slide, index) => (
           <div
             key={index}
-            className={`absolute inset-0 transition-opacity duration-1000 ${
-              index === currentSlide ? "opacity-100" : "opacity-0"
-            }`}
+            className={`absolute inset-0 transition-opacity duration-1000 ${index === currentSlide ? "opacity-100" : "opacity-0"
+              }`}
           >
             <div
               className="absolute inset-0 bg-cover bg-center"
@@ -118,9 +117,8 @@ export default function Hero() {
             <button
               key={index}
               onClick={() => setCurrentSlide(index)}
-              className={`w-12 h-1 rounded-full transition-all ${
-                index === currentSlide ? "bg-primary" : "bg-white/30"
-              }`}
+              className={`w-12 h-1 rounded-full transition-all ${index === currentSlide ? "bg-primary" : "bg-white/30"
+                }`}
               aria-label={`Go to slide ${index + 1}`}
             />
           ))}
